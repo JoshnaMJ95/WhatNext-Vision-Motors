@@ -1,58 +1,90 @@
-# Salesforce DX Project
+# 🚗 WhatNext Vision Motors
+### Salesforce-Based Vehicle Management System
 
-Salesforce DX is a development approach that brings source-driven development, team collaboration, and continuous integration to the Salesforce Platform. Instead of working directly in an org through a web browser, you work with metadata as source files in a local DX project, track changes in version control, and deploy through automated processes.
+A Salesforce-powered vehicle management solution designed to streamline vehicle inventory, customer management, dealer allocation, vehicle orders, test drives, and service requests.
 
-This project template gets you started with the tools and structure you need to build Salesforce applications using source control, scratch orgs, and the Salesforce CLI.
+## 📌 Project Overview
 
-## Prerequisites
+**WhatNext Vision Motors** is a Salesforce application developed to simplify and organize vehicle dealership operations. It provides a centralized platform to manage vehicle stock, customer details, dealer information, orders, test drives, and service requests.
 
-Before you start, make sure you have:
+The system uses Salesforce declarative automation and Apex programming to improve operational efficiency and maintain accurate inventory records.
 
-- **Salesforce CLI** - Download from [developer.salesforce.com/tools/salesforcecli](https://developer.salesforce.com/tools/salesforcecli). See [Install Salesforce CLI](https://developer.salesforce.com/docs/atlas.en-us.sfdx_setup.meta/sfdx_setup/sfdx_setup_install_cli.htm) for details.
-- **VS Code with Salesforce Extension Pack** - See [Installation Instructions](https://developer.salesforce.com/docs/platform/sfvscode-extensions/guide/install.html) for details. Includes the Agentforce Vibes extension.
-- **A development org** - Sign up for a free Developer Edition org [here](https://developer.salesforce.com/signup).
-- **Dev Hub enabled** (optional, required to create scratch orgs) - You can enable Dev Hub in your development org under Setup > Dev Hub.  See [Provide Developers Access to Salesforce DX Tools](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_setup_dx_tools.htm).
+## ✨ Key Features
 
-## Project Structure
+- **Vehicle Management:** Maintain vehicle models, pricing, availability, and stock quantities.
+- **Customer Management:** Store and manage customer contact details and vehicle preferences.
+- **Dealer Management:** Maintain dealer information and support dealer assignment.
+- **Vehicle Order Management:** Create and manage vehicle orders.
+- **Stock Validation:** Prevent orders when the requested vehicle is out of stock and display an appropriate error.
+- **Automatic Dealer Assignment:** Use Salesforce Flow to automate dealer allocation.
+- **Test Drive Management:** Manage test-drive bookings and automate reminder notifications.
+- **Service Request Management:** Track customer vehicle service requests.
 
-Your DX project follows this structure:
+## 🛠️ Technologies Used
 
-- **`force-app/main/default/`** - Your metadata source files live in this default package directory. You can configure additional package directories in the `sfdx-project.json` file.
-- **`config/`** - Scratch org definitions and project settings
-- **`scripts/`** - Automation scripts for common tasks
-- **`sfdx-project.json`** - Project manifest that defines package directories, namespace, API version, and other project-level settings
+- Salesforce CRM
+- Apex Programming
+- Apex Triggers
+- Batch Apex
+- Scheduled Apex
+- Salesforce Flows
+- Custom Objects and Fields
+- Salesforce Lightning Platform
 
-See [Salesforce DX Project Configuration](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_ws_config.htm).
+## 🏗️ Salesforce Components
 
-## Get Started
+### Custom Objects
 
-Ready to start developing? The [Get Started with Salesforce DX](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_get_started_dx.htm) guide walks you through your first project, from creating a scratch org to creating a simple Apex class or LWC to deploying your code to a sandbox.
+1. Vehicle
+2. Vehicle Dealer
+3. Vehicle Customer
+4. Vehicle Order
+5. Vehicle Test Drive
+6. Vehicle Service Request
 
-## Common Salesforce CLI Commands
+### Apex Components
 
-Here are common CLI commands that you'll use the most:
+- `VehicleOrderTrigger` – Handles vehicle order-related trigger events.
+- `VehicleOrderTriggerHandler` – Contains the order trigger handling logic.
+- `VehicleOrderBatch` – Implements batch processing.
+- `VehicleOrderBatchScheduler` – Supports scheduled execution of the batch process.
 
-- `sf org login web`: Authorize an org
-- `sf org open`: Open your org in a browser
-- `sf org create scratch`: Create a scratch org
-- `sf project deploy start`: Deploy metadata to your org
-- `sf project retrieve start`: Retrieve metadata from your org
-- `sf template generate <artifact>`: Scaffold new components, such as Apex classes and triggers, LWC components, Lightning apps, and more
-- `sf apex <command>`: Run Apex tests, run anonymous Apex blocks, and view logs
-- `sf data <command>`: Work with test data
-- `sf alias <command>`: Manage org aliases
-- `sf config <command>`: Configure CLI settings
+### Salesforce Flows
 
-## Use Agentforce Vibes to Build Lightning Apps
+- `Auto_Assign_Dealer` – Automates dealer assignment.
+- `Test_Drive_Reminder` – Supports test-drive reminder automation.
 
-Transform your ideas into custom Lightning apps that extend CRM workflows directly in Lightning Experience. Through natural conversations with Agentforce Vibes, implement custom objects and fields, complex business logic, and dynamic UI components. See [Build a Lightning App Using Agentforce Vibes](https://developer.salesforce.com/docs/platform/einstein-for-devs/guide/lexapp-overview.html).
+## ⚙️ Project Structure
 
-## Additional Resources
+```text
+WhatNext-Vision-Motors/
+│
+├── force-app/
+│   └── main/
+│       └── default/
+│           ├── classes/
+│           ├── flows/
+│           ├── objects/
+│           └── triggers/
+│
+├── manifest/
+│   └── package.xml
+│
+├── sfdx-project.json
+├── package.json
+└── README.md
+```
 
-- [Agentforce Vibes Developer Guide](https://developer.salesforce.com/docs/platform/einstein-for-devs/guide/einstein-overview.html)
-- [Salesforce CLI Installation Guide](https://developer.salesforce.com/docs/atlas.en-us.sfdx_setup.meta/sfdx_setup/sfdx_setup_intro.htm)
-- [Salesforce DX Developer Guide](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/)
-- [Salesforce CLI Command Reference](https://developer.salesforce.com/docs/atlas.en-us.sfdx_cli_reference.meta/sfdx_cli_reference/)
-- [Salesforce CLI Plugin Development Guide](https://developer.salesforce.com/docs/platform/salesforce-cli-plugin/guide/conceptual-overview.html)
-- [Salesforce VS Code Extensions Documentation](https://developer.salesforce.com/tools/vscode/)
+## 🎯 Project Objective
 
+To develop an organized and efficient vehicle dealership management solution using Salesforce, demonstrating practical implementation of CRM concepts, automation, Apex programming, and inventory management.
+
+## 👩‍💻 Developed By
+
+**Salesforce Project Team**
+
+Developed as part of a Salesforce training project.
+
+## 🔗 Repository
+
+[WhatNext Vision Motors – GitHub](https://github.com/JoshnaMJ95/WhatNext-Vision-Motors)
